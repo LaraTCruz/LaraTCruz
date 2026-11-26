@@ -4,8 +4,8 @@
 
 ### Sobre mim
 
-- 🎓 Estudando _Análise e Desenvolvimento de Sistemas em UNOPAR/Anhangera_.
-- 🌱 Aprendendo mais sobre _50 projects in 50 days - HTML, CSS & JavaScript_.
+- 🎓 Tecnóloga em _Análise e Desenvolvimento de Sistemas - UNOPAR/Anhangera_.
+- 🌱 Aprendendo mais sobre _Carreira Desenvolvimento Front-End React - Alura_.
 
 ### Minhas Skills
 
